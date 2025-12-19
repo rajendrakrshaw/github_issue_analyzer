@@ -116,3 +116,15 @@ Below is a log of the key prompts used to build this system, demonstrating the A
 > "Nginx is failing with 'host not found' when trying to proxy to the backend. How do I fix DNS resolution in Docker?"
 > "I'm getting a 'ReadTimeout' when calling the Ollama API. How can I increase the timeout in `httpx`?"
 
+### 4. The Final LLM Prompt
+The actual prompt constructed in `server/app/services/llm.py` to guide the model:
+```text
+Analyze the following GitHub issues.
+
+Issues:
+{issues_text}
+
+User request:
+{prompt}
+```
+
