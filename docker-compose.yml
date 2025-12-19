@@ -15,6 +15,7 @@ services:
 
   ollama:
     image: ollama/ollama:latest
+    container_name: issue_analyzer_ollama
     volumes:
       - ollama_data:/root/.ollama
     networks:
